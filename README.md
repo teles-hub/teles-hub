@@ -1,132 +1,130 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0%3A05070D%2C70%3A0B1F3A%2C100%3A2878C8&height=130&section=header&text=Cau%C3%AA%20Teles&fontSize=46&fontColor=E6EDF7&fontAlignY=32&desc=ADS%20%C2%B7%20Desenvolvimento%20e%20Dados&descSize=24&descAlignY=72&animation=false" alt="Banner em degradê azul-escuro com o nome Cauê Teles e o foco em desenvolvimento de software e análise de dados"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gba/banner-dark.svg">
+  <img src="assets/gba/banner-light.svg" width="100%" alt="Cauê Teles — Java, Python, SQL e ADS">
+</picture>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/cau%C3%AA-teles-b498b4428/"><img src="https://img.shields.io/badge/LinkedIn-1D4E89?style=flat-square" alt="LinkedIn"></a>
+<a href="mailto:teles.cauers@gmail.com"><img src="https://img.shields.io/badge/E--mail-1D4E89?style=flat-square" alt="E-mail"></a>
+<a href="https://github.com/teles-hub?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-1D4E89?style=flat-square" alt="Repositórios no GitHub"></a>
+
+<br>
+<sub>São Paulo, SP · Brasil &nbsp;|&nbsp; ADS · Centro Universitário Senac – Nações Unidas</sub>
 
 </div>
 
-# Cauê Teles
+## Sobre
 
-**Estudante de Análise e Desenvolvimento de Sistemas no Senac São Paulo (unidade Nações Unidas) · Objetivo: estágio em desenvolvimento de software e análise de dados · Primeira oportunidade profissional em TI**
+Estudante de **Análise e Desenvolvimento de Sistemas no Centro Universitário Senac – Nações Unidas**, em busca do primeiro estágio em TI.
 
-[Início](#cauê-teles) · [Sobre](#sobre-mim) · [Formação](#formação) · [Tecnologias](#tecnologias-e-competências) · [Projetos](#projetos-em-destaque) · [Outros](#outros-repositórios) · [Contato](#contato)
+Atualmente estudo **Java**, **Python** e **bancos de dados (SQL, MySQL e Oracle)**, praticando com projetos da faculdade e projetos próprios.
 
----
+| Campo | Atual |
+| :--- | :--- |
+| **Foco de estudo** | Java, Python e bancos de dados relacionais |
+| **Buscando** | Primeira oportunidade de estágio em TI |
+| **Base complementar** | Hardware, redes e suporte técnico |
 
-## Sobre mim
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gba/divider-dark.svg">
+  <img src="assets/gba/divider-light.svg" width="100%" alt="">
+</picture>
 
-Estudante de ADS no Senac São Paulo (unidade Nações Unidas). Foco principal em **desenvolvimento de software** e **análise de dados**; suporte técnico, infraestrutura, hardware e redes aparecem apenas como formação complementar.
+## Tecnologias
 
-Projetos acadêmicos e independentes: escopo, tecnologias e ressalvas em cada card e nos repositórios linkados.
+**Usadas em projetos**
 
----
+![Java](https://img.shields.io/badge/Java-163A5F?style=flat-square)
+![Python](https://img.shields.io/badge/Python-163A5F?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-163A5F?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-163A5F?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-163A5F?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-163A5F?style=flat-square)
+![Gradle](https://img.shields.io/badge/Gradle-163A5F?style=flat-square)
+![Git](https://img.shields.io/badge/Git-163A5F?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-163A5F?style=flat-square)
+
+**Estudos acadêmicos**
+
+![SQL](https://img.shields.io/badge/SQL-235789?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-235789?style=flat-square)
+![Oracle](https://img.shields.io/badge/Oracle-235789?style=flat-square)
+
+**Em aprendizado e base complementar**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-3B6998?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-3B6998?style=flat-square)
+![CSS3](https://img.shields.io/badge/CSS3-3B6998?style=flat-square)
+![Hardware](https://img.shields.io/badge/Hardware-3B6998?style=flat-square)
+![Redes](https://img.shields.io/badge/Redes-3B6998?style=flat-square)
+![Suporte Técnico](https://img.shields.io/badge/Suporte%20T%C3%A9cnico-3B6998?style=flat-square)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gba/divider-dark.svg">
+  <img src="assets/gba/divider-light.svg" width="100%" alt="">
+</picture>
+
+## Projetos
+
+### [Análise de Dados com Python](https://github.com/teles-hub/Analise-de-Dados-com-Python)
+<sub>Projeto individual</sub>
+
+Análise exploratória de avaliações e votos de animes da Crunchyroll, passando por limpeza de dados, estatística descritiva e visualização gráfica.
+
+![Python](https://img.shields.io/badge/Python-163A5F?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-163A5F?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-163A5F?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-163A5F?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-163A5F?style=flat-square)
+
+→ [Abrir notebook no Google Colab](https://colab.research.google.com/github/teles-hub/Analise-de-Dados-com-Python/blob/main/analise_animes_crunchyroll.ipynb)
+
+### [SCC Fabric](https://github.com/teles-hub/SCC-Fabric-Portfolio)
+<sub>Port não oficial em desenvolvimento · continuidade autorizada pelo criador original</sub>
+
+Port independente para Minecraft 1.21.1 (Fabric) envolvendo redes de cabos, armazenamento, terminais e análise de receitas.
+
+![Java 21](https://img.shields.io/badge/Java%2021-163A5F?style=flat-square)
+![Fabric](https://img.shields.io/badge/Fabric-163A5F?style=flat-square)
+![Gradle](https://img.shields.io/badge/Gradle-163A5F?style=flat-square)
+
+### [Projeto Hermes](https://github.com/teles-hub/Proposta-Pi)
+<sub>Projeto integrador em equipe · atuação direta: aplicação de console</sub>
+
+Sistema de vendas em Java com catálogo, carrinho, controle de estoque e persistência em arquivos.
+
+![Java](https://img.shields.io/badge/Java-163A5F?style=flat-square)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gba/divider-dark.svg">
+  <img src="assets/gba/divider-light.svg" width="100%" alt="">
+</picture>
 
 ## Formação
 
-- **Análise e Desenvolvimento de Sistemas** — Senac São Paulo (unidade Nações Unidas; em andamento).
-- **Formação complementar:** Operador de Computador e Front-End · Assistente de Manutenção de Computadores e Redes.
+### Graduação
+* **Análise e Desenvolvimento de Sistemas** — Centro Universitário Senac – Nações Unidas *(em andamento)*
 
----
+### Oracle Academy
+* Java Fundamentals
+* Database Foundations
+* Database Design
 
-## Tecnologias e competências
+### Formação complementar
+* Operador de Computador e Front-End
+* Assistente de Manutenção de Computadores e Redes
 
-### Aplicadas em projetos publicados
-
-- <img src="https://cdn.simpleicons.org/openjdk/4DA6FF" width="16" alt=""> **Java** — aplicação de console do Hermes e port do SCC Fabric (Java 21 e Fabric).
-- <img src="https://cdn.simpleicons.org/python/4DA6FF" width="16" alt=""> **Python** — notebook de análise exploratória e exercícios de estudo.
-- **Pandas**, **Matplotlib** e **Seaborn** — limpeza, estatísticas e visualizações no projeto de análise de dados.
-- <img src="https://cdn.simpleicons.org/gradle/4DA6FF" width="16" alt=""> **Gradle** — build do projeto SCC Fabric.
-- <img src="https://cdn.simpleicons.org/github/4DA6FF" width="16" alt=""> **Git e GitHub** — histórico público, commits e publicação dos repositórios.
-
-### Conhecimentos acadêmicos e formação complementar
-
-- **SQL**, <img src="https://cdn.simpleicons.org/mysql/4DA6FF" width="16" alt=""> **MySQL** e **Oracle Database** — estudos de consultas.
-- <img src="https://cdn.simpleicons.org/html5/4DA6FF" width="16" alt=""> **HTML5** e <img src="https://cdn.simpleicons.org/css/4DA6FF" width="16" alt=""> **CSS3** — formação complementar em Front-End.
-- **Hardware**, **manutenção de computadores** e **redes** — formação complementar.
-
-### Em aprendizado
-
-- <img src="https://cdn.simpleicons.org/javascript/4DA6FF" width="16" alt=""> **JavaScript** — em estudo; a demonstração web do Hermes é de outro integrante.
-
----
-
-## Projetos em destaque
-
-### [SCC Fabric](https://github.com/teles-hub/SCC-Fabric-Portfolio)
-
-![Java 21](https://img.shields.io/badge/Java-21-4DA6FF?style=flat-square&logo=openjdk&logoColor=E6EDF7&labelColor=0B1F3A) [![status do build no GitHub Actions](https://img.shields.io/github/actions/workflow/status/teles-hub/SCC-Fabric-Portfolio/build.yml?branch=main&style=flat-square&label=build&labelColor=0B1F3A&logo=github&logoColor=E6EDF7)](https://github.com/teles-hub/SCC-Fabric-Portfolio/actions/workflows/build.yml)
-
-Port não oficial do mod *Super Cool Calculator* para Minecraft 1.21.1/Fabric, em Java 21. O port foca nos sistemas não combatentes do original: armazenamento, cabos e redes, terminais e análise de receitas.
-
-- **Stack:** Java 21 · Fabric · Gradle · perfil de compatibilidade opcional com Cobblemon 1.8.4 / Cobbleverse 1.8.0 (Campfire Pot).
-- **Situação:** em desenvolvimento; build verificado no CI e 14 assinaturas da API binária do Cobblemon 1.8.4 verificadas automaticamente no `check` do Gradle, **sem validação em jogo**.
-- **Créditos:** mod original de [XxRonaldxX](https://github.com/xXxRonaldxXx/SuperCoolCalculator) ([MIT](https://github.com/teles-hub/SCC-Fabric-Portfolio/blob/main/LICENSE)); port independente por **Cauê Teles**.
-
----
-
-### [Análise de Dados com Python](https://github.com/teles-hub/Analise-de-Dados-com-Python)
-
-![Python](https://img.shields.io/badge/Python-4DA6FF?style=flat-square&logo=python&logoColor=E6EDF7&labelColor=0B1F3A) [![Colab: notebook](https://img.shields.io/badge/Colab-notebook-2878C8?style=flat-square&logo=googlecolab&logoColor=E6EDF7&labelColor=05070D)](https://colab.research.google.com/github/teles-hub/Analise-de-Dados-com-Python/blob/main/analise_animes_crunchyroll.ipynb)
-
-Análise exploratória de notas e votos de animes da Crunchyroll. Resultados registrados nas saídas do notebook: **1.235 de 1.255** títulos com pelo menos um voto; média **4,15** e mediana **4,36** entre esses títulos.
-
-<img src="https://raw.githubusercontent.com/teles-hub/Analise-de-Dados-com-Python/main/images/histograma-notas.png" alt="Histograma da distribuição das notas dos animes da Crunchyroll, com curva KDE, após a exclusão dos títulos sem votos" width="420" />
-
-- **Stack:** Python · Pandas · Matplotlib · Seaborn · kagglehub · Colab.
-- **Situação:** projeto de autoria de Cauê Teles, executável no Google Colab; revisão com apoio do Claude.
-- **Limitação:** números e gráfico extraídos de saídas salvas; notebook não reexecutado nesta revisão. Base [Crunchyroll Anime Ratings](https://www.kaggle.com/datasets/filipefilardi/crunchyroll-anime-ratings), de **filipefilardi**, no Kaggle.
-
----
-
-### [Projeto Hermes](https://github.com/teles-hub/Proposta-Pi)
-
-![Java: console](https://img.shields.io/badge/Java-console-4DA6FF?style=flat-square&logo=openjdk&logoColor=E6EDF7&labelColor=0B1F3A) ![Status: Acadêmico](https://img.shields.io/badge/Status-Acad%C3%AAmico-4DA6FF?style=flat-square&labelColor=0B1F3A)
-
-Projeto Integrador de ADS: sistema de vendas em Java de console com catálogo, carrinho, estoque, cálculo de tributos e persistência em arquivos. A interface web é uma demonstração separada, sem conexão com o núcleo Java.
-
-- **Stack:** Java (console) · HTML5 · CSS3 · JavaScript (demo web) · Python (teste de regressão).
-- **Situação:** projeto acadêmico encerrado; o [teste de regressão](https://github.com/teles-hub/Proposta-Pi/blob/main/tests/test_projeto_pi.py) verifica os cálculos e a gravação de arquivos.
-- **Créditos:** **Cauê Teles** — aplicação Java; **Gabriel Roque** — interface web; **Yuri Vasconcellos** e **Murilo H. P.** — pesquisa de mercado e alíquotas; orientação do **Prof. Marcus Gália**.
-
----
-
-## Outros repositórios
-
-Repositórios de estudo e apoio:
-
-- [Algoritmos e Programação](https://github.com/teles-hub/Algoritmos-e-Programa-o) — estudos acadêmicos em Java (62 arquivos `.java` de exercícios e atividades).
-- [Aprendendo em casa](https://github.com/teles-hub/Aprendendo-em-casa) — estudos independentes de Java e Python (18 arquivos Java e 4 Python).
-- [Tic-em-Trilhas](https://github.com/teles-hub/Tic-em-Trilhas) — trilhas de exercícios em Java e Python; repositório de estudo.
-- [dio-lab-open-source](https://github.com/teles-hub/dio-lab-open-source) — fork de estudo da DIO; não é projeto autoral (PR de perfil aberto, não mergeado).
-
-<details>
-<summary>Atividade pública no GitHub</summary>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gba/divider-dark.svg">
+  <img src="assets/gba/divider-light.svg" width="100%" alt="">
+</picture>
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=teles-hub&card_width=340&hide_rank=true&show_icons=true&theme=github_dark&title_color=4DA6FF&icon_color=4DA6FF&text_color=E6EDF7&bg_color=0B1F3A&border_color=2878C8&hide_border=false" alt="Cartão de atividade pública de Cauê Teles no GitHub"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/teles-hub/teles-hub/gh-pages/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/teles-hub/teles-hub/gh-pages/github-contribution-grid-snake.svg" alt="Gráfico de contribuições no GitHub">
+  </picture>
 </div>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=teles-hub&layout=compact&langs_count=5&card_width=340&theme=github_dark&title_color=4DA6FF&text_color=E6EDF7&bg_color=0B1F3A&border_color=2878C8&hide_border=false" alt="Linguagens mais usadas nos repositórios públicos de Cauê Teles"/>
-
-</div>
-
-Cards do GitHub Readme Stats, com dados dinâmicos. Se não carregarem, a atividade pública pode ser conferida no [perfil](https://github.com/teles-hub) e nos [repositórios](https://github.com/teles-hub?tab=repositories).
-
-</details>
-
----
-
-## Contato
-
-<div align="center">
-
-[![GitHub: teles-hub](https://img.shields.io/badge/GitHub-teles--hub-2878C8?style=for-the-badge&logo=github&logoColor=E6EDF7&labelColor=05070D)](https://github.com/teles-hub)
-[![LinkedIn: Cauê Teles](https://img.shields.io/badge/LinkedIn-Cau%C3%AA%20Teles-4DA6FF?style=for-the-badge&logo=linkedin&logoColor=05070D&labelColor=05070D)](https://www.linkedin.com/in/cau%C3%AA-teles-b498b4428/)
-[![Email: teles.cauers@gmail.com](https://img.shields.io/badge/Email-teles.cauers%40gmail.com-4DA6FF?style=for-the-badge&logo=gmail&logoColor=E6EDF7&labelColor=05070D)](mailto:teles.cauers@gmail.com)
-
-</div>
-
-São Paulo/SP.
