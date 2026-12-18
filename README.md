@@ -106,7 +106,7 @@ Sistema de vendas em Java com catálogo, carrinho, controle de estoque e persist
 ## Formação
 
 ### Graduação
-* **Análise e Desenvolvimento de Sistemas** — Centro Universitário Senac – Nações Unidas *(em andamento)*
+* **Análise e Desenvolvimento de Sistemas** — Centro Universitário Senac – Nações Unidas *(em andamento · previsão de conclusão: dez/2028)*
 
 ### Oracle Academy
 * Java Fundamentals
