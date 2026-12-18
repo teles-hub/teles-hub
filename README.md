@@ -37,30 +37,30 @@ Atualmente estudo **Java**, **Python** e **bancos de dados (SQL, MySQL e Oracle)
 
 **Usadas em projetos**
 
-![Java](https://img.shields.io/badge/Java-163A5F?style=flat-square)
-![Python](https://img.shields.io/badge/Python-163A5F?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-163A5F?style=flat-square)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-163A5F?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-163A5F?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-163A5F?style=flat-square)
-![Gradle](https://img.shields.io/badge/Gradle-163A5F?style=flat-square)
-![Git](https://img.shields.io/badge/Git-163A5F?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-163A5F?style=flat-square)
+![Java](https://img.shields.io/badge/Java-1D4E89?style=flat-square)
+![Python](https://img.shields.io/badge/Python-1D4E89?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-1D4E89?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1D4E89?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-1D4E89?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-1D4E89?style=flat-square)
+![Gradle](https://img.shields.io/badge/Gradle-1D4E89?style=flat-square)
+![Git](https://img.shields.io/badge/Git-1D4E89?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-1D4E89?style=flat-square)
 
 **Estudos acadêmicos**
 
-![SQL](https://img.shields.io/badge/SQL-235789?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-235789?style=flat-square)
-![Oracle](https://img.shields.io/badge/Oracle-235789?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-1D4E89?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-1D4E89?style=flat-square)
+![Oracle](https://img.shields.io/badge/Oracle-1D4E89?style=flat-square)
 
 **Em aprendizado e base complementar**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-3B6998?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-3B6998?style=flat-square)
-![CSS3](https://img.shields.io/badge/CSS3-3B6998?style=flat-square)
-![Hardware](https://img.shields.io/badge/Hardware-3B6998?style=flat-square)
-![Redes](https://img.shields.io/badge/Redes-3B6998?style=flat-square)
-![Suporte Técnico](https://img.shields.io/badge/Suporte%20T%C3%A9cnico-3B6998?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-1D4E89?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-1D4E89?style=flat-square)
+![CSS3](https://img.shields.io/badge/CSS3-1D4E89?style=flat-square)
+![Hardware](https://img.shields.io/badge/Hardware-1D4E89?style=flat-square)
+![Redes](https://img.shields.io/badge/Redes-1D4E89?style=flat-square)
+![Suporte Técnico](https://img.shields.io/badge/Suporte%20T%C3%A9cnico-1D4E89?style=flat-square)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/gba/divider-dark.svg">
@@ -74,11 +74,11 @@ Atualmente estudo **Java**, **Python** e **bancos de dados (SQL, MySQL e Oracle)
 
 Análise exploratória de avaliações e votos de animes da Crunchyroll, passando por limpeza de dados, estatística descritiva e visualização gráfica.
 
-![Python](https://img.shields.io/badge/Python-163A5F?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-163A5F?style=flat-square)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-163A5F?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-163A5F?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-163A5F?style=flat-square)
+![Python](https://img.shields.io/badge/Python-1D4E89?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-1D4E89?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1D4E89?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-1D4E89?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-1D4E89?style=flat-square)
 
 → [Abrir notebook no Google Colab](https://colab.research.google.com/github/teles-hub/Analise-de-Dados-com-Python/blob/main/analise_animes_crunchyroll.ipynb)
 
@@ -87,16 +87,16 @@ Análise exploratória de avaliações e votos de animes da Crunchyroll, passand
 
 Port independente para Minecraft 1.21.1 (Fabric) envolvendo redes de cabos, armazenamento, terminais e análise de receitas.
 
-![Java 21](https://img.shields.io/badge/Java%2021-163A5F?style=flat-square)
-![Fabric](https://img.shields.io/badge/Fabric-163A5F?style=flat-square)
-![Gradle](https://img.shields.io/badge/Gradle-163A5F?style=flat-square)
+![Java 21](https://img.shields.io/badge/Java%2021-1D4E89?style=flat-square)
+![Fabric](https://img.shields.io/badge/Fabric-1D4E89?style=flat-square)
+![Gradle](https://img.shields.io/badge/Gradle-1D4E89?style=flat-square)
 
 ### [Projeto Hermes](https://github.com/teles-hub/Proposta-Pi)
 <sub>Projeto integrador em equipe · atuação direta: aplicação de console</sub>
 
 Sistema de vendas em Java com catálogo, carrinho, controle de estoque e persistência em arquivos.
 
-![Java](https://img.shields.io/badge/Java-163A5F?style=flat-square)
+![Java](https://img.shields.io/badge/Java-1D4E89?style=flat-square)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/gba/divider-dark.svg">
