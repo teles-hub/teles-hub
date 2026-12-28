@@ -98,6 +98,16 @@ Sistema de loja de tênis em Java com catálogo e controle de estoque para 20 mo
 
 ![Java](https://img.shields.io/badge/Java-1D4E89?style=flat-square)
 
+
+### [Anbu-ops](https://github.com/teles-hub/Anbu-ops)
+<sub>Projeto individual</sub>
+
+Kit local para candidaturas em tecnologia: triagem de vagas, curr?culo em Markdown sem inventar fatos e prote??o de dados pessoais, usado com agente de IA.
+
+![Node.js](https://img.shields.io/badge/Node.js-1D4E89?style=flat-square)
+![Python](https://img.shields.io/badge/Python-1D4E89?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1D4E89?style=flat-square)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/gba/divider-dark.svg">
   <img src="assets/gba/divider-light.svg" width="100%" alt="">
